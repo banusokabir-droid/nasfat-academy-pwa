@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#173e8a">
+  <title>NASFAT ACADEMY NEW BUSSA - Offline Admin PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icon-192.png">
+</head>
+<body>
+  <nav class="nav">
+    <strong>NASFAT ACADEMY NEW BUSSA</strong>
+    <span style="font-size:13px;">Offline PWA</span>
+  </nav>
+  <div class="container">
+    <div id="installBanner" class="install-banner">
+      This app works completely offline. <button onclick="installApp()" style="margin-left:8px;padding:4px 10px;background:#059669;color:white;border:none;border-radius:4px;">Install</button>
+    </div>
+    <div class="header">
+      <h1>NASFAT ACADEMY NEW BUSSA</h1>
+      <div class="motto">Knowledge, Faith and Worship</div>
+      <div class="address">Along General Hospital, Benue Road, New Bussa, Niger State<br>Tel: 08169928001 | 08134570108</div>
+    </div>
+    <div class="title">STAFF & MATERIALS MANAGEMENT</div>
+    <p style="text-align:center; margin-bottom:16px; color:#4b5563;">Choose your dashboard. All features work offline after first load.</p>
+
+    <div class="dashboard">
+      <div class="card">
+        <h3>🛡️ Super Admin Dashboard</h3>
+        <p>Full access to generate and oversee monthly salary schedules and material requests for the entire academy.</p>
+        <a href="salary.html" class="btn btn-pdf">Salary Payment</a>
+        <a href="material.html" class="btn" style="background:#3b82f6;color:white;margin-left:8px;">Material Request</a>
+      </div>
+      <div class="card">
+        <h3>👨‍🏫 Headteacher / Principal</h3>
+        <p>Prepare monthly salary payment schedule and item/material request forms for submission and approval.</p>
+        <a href="salary.html" class="btn btn-pdf">Create Salary Schedule</a>
+        <a href="material.html" class="btn" style="background:#059669;color:white;margin-left:8px;">Create Material Request</a>
+      </div>
+    </div>
+
+    <div class="note" style="margin-top:24px;">
+      Approval chain on every form: Requested by Headteacher/Principal → Verified by Education Secretary → Approved by Chairman.<br>
+      Use Print or Download PDF buttons on each template. Works fully offline.
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
